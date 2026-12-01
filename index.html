@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Independent postgraduate student researcher exploring VLSI, semiconductor technology, photonics and integrated optoelectronics.">
+  <title>Independent Student Researcher | Technology & Research</title>
+  <style>
+    :root { --bg:#0b1220; --panel:#111c30; --text:#edf3ff; --muted:#a9b8d0; --accent:#72d6c2; --line:#263650; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:linear-gradient(145deg,#0b1220,#101c30); color:var(--text); }
+    .wrap { width:min(100% - 40px, 980px); margin:auto; }
+    header { padding:76px 0 54px; border-bottom:1px solid var(--line); }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.3rem,6vw,4.4rem); line-height:1.08; margin:14px 0 18px; letter-spacing:-.04em; }
+    .lead { max-width:720px; color:var(--muted); font-size:1.13rem; }
+    section { padding:38px 0; border-bottom:1px solid var(--line); }
+    h2 { font-size:1.45rem; margin:0 0 14px; }
+    p { color:var(--muted); margin:0 0 12px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:18px; }
+    .card { background:rgba(17,28,48,.88); border:1px solid var(--line); border-radius:16px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:1.05rem; color:var(--text); }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:16px; }
+    .tag { border:1px solid #34506a; color:#cfe7ef; border-radius:999px; padding:6px 11px; font-size:.88rem; }
+    footer { padding:26px 0 42px; color:var(--muted); font-size:.9rem; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Independent Student Researcher</div>
+      <h1>Semiconductors.<br>Photonics. Computing.</h1>
+      <p class="lead">A postgraduate student researcher interested in semiconductor technology, VLSI, photonics and integrated optoelectronics. This page provides a brief overview of my academic and technical interests.</p>
+      <div class="tags">
+        <span class="tag">VLSI & IC Design</span><span class="tag">Silicon Photonics</span>
+        <span class="tag">Integrated Optoelectronics</span><span class="tag">Scientific Computing</span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>About</h2>
+      <p>I am pursuing postgraduate study in the VLSI domain, with research interests at the intersection of semiconductor devices, integrated photonics and electronic-photonic systems. I use programming and simulation tools to support learning, technical exploration and academic research.</p>
+    </section>
+    <section>
+      <h2>Research interests</h2>
+      <div class="grid">
+        <article class="card"><h3>VLSI & Semiconductor Technology</h3><p>Integrated-circuit concepts, semiconductor processes, device technology and circuit-oriented problem solving.</p></article>
+        <article class="card"><h3>Photonics & PICs</h3><p>Integrated photonic circuits, optical waveguides, grating couplers and photonic device fundamentals.</p></article>
+        <article class="card"><h3>Analog & Electronic-Photonic Systems</h3><p>Exploring analog circuit concepts and interfaces relevant to photonic and optoelectronic systems.</p></article>
+        <article class="card"><h3>Scientific Computing</h3><p>Python-based scripting, simulation workflows, data analysis and technical documentation.</p></article>
+      </div>
+    </section>
+    <section>
+      <h2>Tools & technical work</h2>
+      <p>Areas of hands-on and learning activity include Python, scientific data analysis, optical characterization workflows, semiconductor process tools and simulation-oriented research.</p>
+    </section>
+    <section>
+      <h2>Purpose</h2>
+      <p>This website is a personal academic portfolio for research, education and technical exploration. It is not a registered company website and does not represent an organization or commercial service.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Independent Student Researcher · Academic portfolio</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
